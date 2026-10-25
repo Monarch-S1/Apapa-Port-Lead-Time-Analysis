@@ -74,7 +74,7 @@ Dispatch Lead Days has the widest variance (1–23 days), suggesting truck logis
 | Delayed - Traffic | 962 | 19% | 5 | 9 | 15 |
 | Cleared & Dispatched | 2,303 | 46% | 5 | 4 | 10 |
 
-**Key insight:** Customs delays are the dominant bottleneck — 60% more cases than traffic delays, and 3 days longer per incident. The clearance stage is where customs-delayed shipments lose the most time (12 days vs 5 for traffic). Traffic delays compound at the dispatch stage (9 days vs 6 for customs).
+**Key insight:** Customs delays are the dominant bottleneck — 54% more cases than traffic delays, and 3 days longer per incident. The clearance stage is where customs-delayed shipments lose the most time (12 days vs 5 for traffic). Traffic delays compound at the dispatch stage (9 days vs 6 for customs).
 
 ### Clearance Lead Time by Cargo Type
 
