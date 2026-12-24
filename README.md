@@ -150,6 +150,31 @@ Shipments with Total Lead Days ≥ 15 are flagged as Critical. The threshold was
 ![Apapa Port Dashboard](assets/dashboard_preview.png)
 
 ---
+## Recommendations
+
+Based on the analysis of 5,000 shipment records, Apapa Port’s delays are structural rather than seasonal—driven primarily by customs clearance bottlenecks and unpredictable post-clearance dispatch. The following targeted interventions address the highest-impact drivers of lead time:
+
+1. **Prioritize Customs Clearance Reform (Highest Impact)**
+   * **Finding:** `Delayed - Customs` accounts for **29%** of all shipments (1,485 cases), adding an average of **7 extra days** in clearance alone (12 days vs. the 5-day baseline) and pushing total lead time to **18 days**.
+   * **Action:** Expand pre-arrival documentation processing, digitize customs declarations, and reallocate inspection capacity to clear backlog before vessels dock.
+
+2. **Establish a Priority Lane for Medical Supplies**
+   * **Finding:** Medical Supplies experience the highest delay rate (**52%**) and take longer to clear on average (**8 days** vs. 7 days for FMCG, Raw Materials, and Electronics).
+   * **Action:** Implement dedicated regulatory inspection channels and pre-cleared compliance checklists for high-priority medical cargo to reduce friction.
+
+3. **Stabilize Post-Clearance Dispatch**
+   * **Finding:** `Dispatch Lead Days` exhibit the widest operational spread (**1–23 days**), creating severe downstream unpredictability.
+   * **Action:** Enforce scheduled truck call-up slots and expand off-dock staging areas to smooth haulage availability and reduce gate congestion.
+
+4. **Invest in Year-Round Capacity, Not Seasonal Staffing**
+   * **Finding:** Monthly delay rates remain consistently flat (**46%–54%**) from January to June 2025, confirming chronic congestion rather than peak-season spikes.
+   * **Action:** Shift budget from temporary peak-period fixes toward permanent process automation, yard expansion, and workflow standardization.
+
+5. **Implement a 15-Day SLA Escalation Alert**
+   * **Finding:** Healthy shipments clear within **10 days**, making **15 days** (1.5× baseline) a clear threshold for critical slippage.
+   * **Action:** Configure automated tracking alerts at Day 15 (`Total Lead Days ≥ 15`) to trigger manual intervention before shipments drift into the 20–28 day tail.
+
+---
 ## How to Replicate
 
 1. Import `port_data_cleaned.csv` into SQL Server
